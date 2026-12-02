@@ -1,18 +1,13 @@
 import React from "react";
 import { Link } from "wouter";
 import { COUNTS } from "@/data/entries";
+import { useNow, type NowItem } from "@/data/now";
 
 const LINKS = [
   { label: "github", href: "https://github.com/kysariin" },
   { label: "linkedin", href: "https://www.linkedin.com/in/kate-harris-/" },
   { label: "instagram", href: "https://www.instagram.com/accio.kate" },
   { label: "spotify", href: "https://open.spotify.com/user/qwrr744ji1ksssoqcw60wyb39" },
-];
-
-const NOW = [
-  { label: "hearing", value: "—" },
-  { label: "reading", value: "—" },
-  { label: "watching", value: "—" },
 ];
 
 export function Shell({
@@ -24,6 +19,13 @@ export function Shell({
   meta?: React.ReactNode;
   children: React.ReactNode;
 }) {
+  const now = useNow();
+  const NOW = [
+    { label: "hearing", item: now.hearing },
+    { label: "reading", item: now.reading[0] },
+    { label: "watching", item: now.watching },
+  ];
+
   return (
     <div className="min-h-screen bg-bg text-ink flex flex-wrap items-start">
       <aside className="w-full border-b border-rule-soft box-border p-8 flex flex-col justify-between gap-10 min-[861px]:w-[268px] min-[861px]:flex-none min-[861px]:border-b-0 min-[861px]:border-r min-[861px]:px-9 min-[861px]:py-14 min-[861px]:min-h-screen min-[861px]:sticky min-[861px]:top-0">
@@ -49,7 +51,7 @@ export function Shell({
               {NOW.map((line) => (
                 <span key={line.label}>
                   <span className="text-dimmer">{line.label} · </span>
-                  {line.value}
+                  <NowValue item={line.item} />
                 </span>
               ))}
             </div>
@@ -110,4 +112,8 @@ export function RailMeta({ rows }: { rows: Array<{ label: string; value: React.R
       ))}
     </div>
   );
+}
+
+export function NowValue({ item }: { item: NowItem }) {
+  return <>{item.text}</>;
 }

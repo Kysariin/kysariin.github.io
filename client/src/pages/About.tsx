@@ -1,15 +1,16 @@
 import React from "react";
-import { Shell, RailMeta } from "@/components/Shell";
-
-const CARDS = [
-  { label: "reading", value: "The Dispossessed by Ursula K Le Guin" },
-  //{ label: "re-reading", value: "—" },
-  { label: "watching", value: "Daemons of the Shadow Realm" },
-  { label: "hearing", value: "everything. but probably Radiohead" },
-  { label: "working on", value: "palette town!" },
-];
+import { Shell, RailMeta, NowValue } from "@/components/Shell";
+import { useNow, type NowItem } from "@/data/now";
 
 export default function About() {
+  const now = useNow();
+  const CARDS: Array<{ label: string; items: NowItem[] }> = [
+    { label: "reading", items: now.reading },
+    { label: "watching", items: [now.watching] },
+    { label: now.hearing.live ? "hearing · live" : "hearing", items: [now.hearing] },
+    { label: "working on", items: [{ text: "palette town!" }] },
+  ];
+
   return (
     <Shell meta={<RailMeta rows={[{ label: "elsewhere", value: "github · linkedin · instagram · spotify" }]} />}>
       <div className="flex flex-col gap-10">
@@ -31,7 +32,13 @@ export default function About() {
             {CARDS.map((card) => (
               <div key={card.label} className="border border-rule bg-panel p-[18px] flex flex-col gap-2.5">
                 <span className="font-mono text-[9px] tracking-[0.18em] uppercase text-label">{card.label}</span>
-                <span className="text-[14px] leading-[1.7] text-body">{card.value}</span>
+                <div className="flex flex-col gap-1.5 text-[14px] leading-[1.7] text-body">
+                  {card.items.map((item) => (
+                    <span key={item.text}>
+                      <NowValue item={item} />
+                    </span>
+                  ))}
+                </div>
               </div>
             ))}
           </div>

@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Rebuild every 3 hours so the "reading" line picks up Goodreads changes.
+  schedule:
+    - cron: "17 */3 * * *"
 
 permissions:
   contents: read
@@ -33,8 +36,13 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      - name: Refresh now.json from Goodreads
+        run: node scripts/fetch-now.mjs
+
       - name: Build (Vite)
         run: npx vite build
+        env:
+          VITE_LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
 
       - name: SPA fallback for client routing
         run: cp dist/public/index.html dist/public/404.html
