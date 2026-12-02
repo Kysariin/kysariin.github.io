@@ -35,6 +35,7 @@ const SHORT: Record<string, string> = {
   babel: "a babbling brook and an R2D2 engine in WebAudio",
   "multi-mode-synth": "additive, AM, and FM modes on the keyboard",
   "colorful-keyboard": "a polyphonic synth that maps pitch to color",
+  "lastfm-gridmaker": "monthly album grids from Last.fm scrobbles",
 };
 
 const SOURCE: Record<string, string> = {
@@ -47,6 +48,7 @@ const SOURCE: Record<string, string> = {
   babel: "https://github.com/Kysariin/lab3_compsound",
   "multi-mode-synth": "https://github.com/Kysariin/colorful-keyboard-with-synth",
   "colorful-keyboard": "https://github.com/kysariin/colorful-keyboard",
+  "lastfm-gridmaker": "https://github.com/Kysariin/lastfm-gridmaker",
 };
 
 const THUMBNAIL: Record<string, string> = {
@@ -64,7 +66,7 @@ const projectEntries: Entry[] = (Object.values(PROJECTS).flat() as any[]).map((p
   thumbnailUrl: THUMBNAIL[p.slug],
   tags: p.tags,
   source: SOURCE[p.slug],
-  classwork: true,
+  classwork: p.classwork ?? true,
   content: p.content,
 }));
 

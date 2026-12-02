@@ -69,6 +69,9 @@ import mtaPythonSim from "@/assets/mta/pythonsim.gif";
 import mtaBackOfBoard from "@/assets/mta/backofboard (finished).jpg";
 import mtaWiringDone from "@/assets/mta/wiring done.jpg";
 
+// lastfm-gridmaker image
+import gridmakerUiImage from "@/assets/lastfm-gridmaker/gridmaker_ui.png";
+
 export const PROJECTS = {
   hardware: [
     {
@@ -1576,6 +1579,37 @@ export const PROJECTS = {
         </>
       )
     }
+  ],
+  software: [
+    {
+      slug: "lastfm-gridmaker",
+      title: "lastfm-gridmaker",
+      date: "2026-12-01",
+      classwork: false,
+      description: "A browser tool that turns a month (or any date range) of Last.fm scrobbles into a ranked grid of album covers, with the period's top songs listed underneath.",
+      tags: ["javascript", "canvas", "last.fm api", "cloudflare workers"],
+      imageUrl: gridmakerUiImage,
+      content: (
+        <>
+          <h3>
+            <a href="https://kysariin.github.io/lastfm-gridmaker/" target="_blank">LAUNCH GRIDMAKER</a>
+          </h3>
+
+          <h2>Concept</h2>
+          <p>
+            For over two years I've posted a 10×10 grid of my most-played albums at the end of every month. This month the tools I usually use weren't working, so I wrote my own. It also fixed something I'd worked around for years: most collage generators use Last.fm's rolling "last 30 days," which never lines up with an actual calendar month. This one counts every play inside the month itself, and lists my top songs too, which makes picking a song to pair with the grid easy.
+          </p>
+
+          <h2>How It Works</h2>
+          <p>
+            Instead of Last.fm's precomputed charts, it pulls the raw scrobble history for the exact period (in your local time zone) and ranks albums itself. Pages are fetched through a small worker pool with retries, and covers Last.fm is missing are looked up on iTunes with strict title matching -- a wrong cover is worse than a text tile. The grid is drawn on a <code>&lt;canvas&gt;</code> at full export size, so the PNG you download is exactly what's on screen.
+          </p>
+          <p>
+            The page is plain HTML, CSS, and JavaScript with no build step. So that anyone can use it without an API key, requests go through a Cloudflare Worker that holds the key, with an origin check and a per-visitor rate limit.
+          </p>
+        </>
+      ),
+    },
   ],
   research: [],
 };
