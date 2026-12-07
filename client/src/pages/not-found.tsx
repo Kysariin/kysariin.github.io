@@ -5,8 +5,8 @@ import { Shell } from "@/components/Shell";
 export default function NotFound() {
   return (
     <Shell>
-      <h1 className="text-[52px] leading-none">not found</h1>
-      <p className="mt-4 text-[16px] leading-[1.85] text-muted">
+      <h1 className="text-hero leading-display">not found</h1>
+      <p className="mt-s4 text-body-md leading-body text-muted">
         nothing at that address.{" "}
         <Link href="/" className="text-iris">
           back to the index

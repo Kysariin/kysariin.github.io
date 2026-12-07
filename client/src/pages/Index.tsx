@@ -3,7 +3,6 @@ import { Link, useSearch } from "wouter";
 import { Shell } from "@/components/Shell";
 import { Threshold } from "@/components/Threshold";
 import { ENTRIES, shortDate, type Entry } from "@/data/entries";
-import { cn } from "@/lib/utils";
 
 export default function Index() {
   const search = useSearch();
@@ -25,9 +24,9 @@ export default function Index() {
 
       <div id="index">
         <Shell active={(kind as "project" | "writing" | null) ?? "all"}>
-          <div className="flex items-baseline justify-between border-b border-rule pb-3">
-            <span className="font-mono text-[10px] tracking-[0.2em] uppercase text-dim">index · newest first</span>
-            <span className="font-jp text-[12px] tracking-[0.24em] text-label">全部</span>
+          <div className="flex items-baseline justify-between border-b border-rule pb-s3">
+            <span className="font-mono text-mono-sm text-dim">index · newest first</span>
+            <span className="font-jp text-jp tracking-jp text-dim">全部</span>
           </div>
 
           <div className="flex flex-col">
@@ -37,7 +36,7 @@ export default function Index() {
           </div>
 
           {shown.length === 0 && (
-            <p className="py-10 font-mono text-[11px] tracking-[0.1em] text-faint">nothing here yet</p>
+            <p className="py-s8 font-mono text-mono-sm text-dim">nothing here yet</p>
           )}
         </Shell>
       </div>
@@ -54,7 +53,7 @@ const KIND_LABEL: Record<Entry["kind"], string> = {
 const KIND_COLOR: Record<Entry["kind"], string> = {
   project: "text-iris",
   writing: "text-moss",
-  note: "text-dimmer",
+  note: "text-dim",
 };
 
 function IndexRow({ entry }: { entry: Entry }) {
@@ -64,28 +63,29 @@ function IndexRow({ entry }: { entry: Entry }) {
   return (
     <Link
       href={href}
-      className="grid grid-cols-[88px_1fr_68px] gap-[22px] items-start py-5 border-b border-rule-soft hover:bg-panel transition-colors duration-150"
+      className="grid grid-cols-[88px_1fr_68px] gap-s5 items-start py-row-y border-b border-rule-soft hover:bg-panel transition-colors duration-150"
     >
-      <span className={cn("font-mono text-[10px] tracking-[0.16em] uppercase pt-[7px]", KIND_COLOR[entry.kind])}>
+      {/* plain concat: tailwind-merge would read text-mono-xs and the kind color as one group and drop the size */}
+      <span className={`font-mono text-mono-xs tracking-label uppercase pt-row-label ${KIND_COLOR[entry.kind]}`}>
         {KIND_LABEL[entry.kind]}
       </span>
 
-      <span className="flex gap-[18px]">
+      <span className="flex gap-s4">
         {thumbSrc && (
           <img
             src={thumbSrc}
             alt=""
             loading="lazy"
-            className="w-[104px] h-16 object-cover grayscale contrast-[1.05] opacity-60 flex-none"
+            className="w-[104px] h-16 object-cover grayscale contrast-[1.05] brightness-75 flex-none"
           />
         )}
-        <span className="flex flex-col gap-1.5">
-          <span className="font-serif text-[27px] leading-[1.2] text-ink">{entry.title}</span>
-          <span className="text-[14px] leading-[1.7] text-muted line-clamp-2">{entry.short}</span>
+        <span className="flex flex-col gap-s1">
+          <span className="font-serif font-title text-entry leading-title text-ink">{entry.title}</span>
+          <span className="text-body-xs leading-body-tight text-muted line-clamp-2">{entry.short}</span>
         </span>
       </span>
 
-      <span className="font-mono text-[11px] text-dim text-right pt-[7px]">{shortDate(entry.date)}</span>
+      <span className="font-mono text-mono-sm text-dim text-right pt-row-label">{shortDate(entry.date)}</span>
     </Link>
   );
 }

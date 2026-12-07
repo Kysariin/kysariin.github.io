@@ -13,8 +13,8 @@ export default function About() {
 
   return (
     <Shell meta={<RailMeta rows={[{ label: "elsewhere", value: "github · linkedin · instagram · spotify" }]} />}>
-      <div className="flex flex-col gap-10">
-        <h1 className="text-[52px] leading-[1.05]">about</h1>
+      <div className="flex flex-col gap-s8">
+        <h1 className="text-hero leading-display">about</h1>
 
         <div className="prose-site">
           <p>
@@ -26,13 +26,13 @@ export default function About() {
           </p>
         </div>
 
-        <div className="flex flex-col gap-[18px] max-w-[760px]">
-          <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-label">currently</span>
-          <div className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-[18px]">
+        <div className="flex flex-col gap-s4 max-w-[760px]">
+          <span className="font-mono text-mono-sm text-dim">currently</span>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-s3">
             {CARDS.map((card) => (
-              <div key={card.label} className="border border-rule bg-panel p-[18px] flex flex-col gap-2.5">
-                <span className="font-mono text-[9px] tracking-[0.18em] uppercase text-label">{card.label}</span>
-                <div className="flex flex-col gap-1.5 text-[14px] leading-[1.7] text-body">
+              <div key={card.label} className="border border-rule bg-panel p-s4 flex flex-col gap-s2">
+                <span className="font-mono text-mono-xs tracking-label uppercase text-dim">{card.label}</span>
+                <div className="flex flex-col gap-s1 text-body-xs leading-body-tight text-body">
                   {card.items.map((item) => (
                     <span key={item.text}>
                       <NowValue item={item} />

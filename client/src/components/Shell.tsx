@@ -28,43 +28,43 @@ export function Shell({
 
   return (
     <div className="min-h-screen bg-bg text-ink flex flex-wrap items-start">
-      <aside className="w-full border-b border-rule-soft box-border p-8 flex flex-col justify-between gap-10 min-[861px]:w-[268px] min-[861px]:flex-none min-[861px]:border-b-0 min-[861px]:border-r min-[861px]:px-9 min-[861px]:py-14 min-[861px]:min-h-screen min-[861px]:sticky min-[861px]:top-0">
-        <div className="flex flex-col gap-[34px]">
-          <Link href="/" className="font-serif text-[34px] leading-[1.05] text-ink lowercase w-fit">
+      <aside className="w-full border-b border-rule-soft box-border px-s5 py-s7 flex flex-col justify-between gap-s8 min-[861px]:w-rail min-[861px]:flex-none min-[861px]:border-b-0 min-[861px]:border-r min-[861px]:px-rail-pad min-[861px]:py-s9 min-[861px]:min-h-screen min-[861px]:sticky min-[861px]:top-0">
+        <div className="flex flex-col gap-s7">
+          <Link href="/" className="font-serif font-display text-rail-name leading-display text-ink lowercase w-fit">
             kate
             <br />
             harris
           </Link>
 
           {meta ?? (
-            <nav className="flex flex-col gap-2.5 font-mono text-[11px]">
-              <span className="text-label tracking-[0.18em] uppercase">show</span>
+            <nav className="flex flex-col gap-s2 font-mono text-mono-sm">
+              <span className="text-dim">show</span>
               <FilterLink href="/" label="everything" count={COUNTS.all} active={!active || active === "all"} />
               <FilterLink href="/?kind=project" label="projects" count={COUNTS.project} active={active === "project"} />
               <FilterLink href="/?kind=writing" label="writing" count={COUNTS.writing} active={active === "writing"} />
             </nav>
           )}
 
-          <div className="border-t border-rule-soft pt-[22px] flex flex-col gap-3.5">
-            <span className="font-mono text-[10px] tracking-[0.18em] uppercase text-label">now</span>
-            <div className="flex flex-col gap-1.5 text-[13px] leading-[1.5] text-[#a8a4b8]">
+          <div className="border-t border-rule-soft pt-s5 flex flex-col gap-s3">
+            <span className="font-mono text-mono-sm text-dim">now</span>
+            <div className="flex flex-col gap-s1 text-body-xs leading-body-tight text-muted">
               {NOW.map((line) => (
                 <span key={line.label}>
-                  <span className="text-dimmer">{line.label} · </span>
+                  <span className="text-dim">{line.label} · </span>
                   <NowValue item={line.item} />
                 </span>
               ))}
             </div>
           </div>
 
-          <div className="border-t border-rule-soft pt-[22px] font-mono text-[11px]">
+          <div className="border-t border-rule-soft pt-s5 font-mono text-mono-sm">
             <Link href="/about" className="text-dim hover:text-ink transition-colors duration-150 w-fit">
               about
             </Link>
           </div>
         </div>
 
-        <div className="flex flex-col gap-2.5 font-mono text-[11px] text-dimmer pt-10">
+        <div className="flex flex-col gap-s2 font-mono text-mono-sm text-dim pt-s8">
           {LINKS.map((l) => (
             <a
               key={l.href}
@@ -76,11 +76,11 @@ export function Shell({
               {l.label}
             </a>
           ))}
-          <span className="pt-1.5 text-faint">© {new Date().getFullYear()}</span>
+          <span className="pt-s1 text-dim">© {new Date().getFullYear()}</span>
         </div>
       </aside>
 
-      <main className="flex-1 w-full min-w-0 box-border p-8 max-w-[1000px] min-[861px]:px-[64px] min-[861px]:pt-[56px] min-[861px]:pb-[88px]">
+      <main className="flex-1 w-full min-w-0 box-border px-s5 pt-s7 pb-s9 max-w-content min-[861px]:px-pad-x min-[861px]:pt-pad-top min-[861px]:pb-pad-bottom">
         {children}
       </main>
     </div>
@@ -100,14 +100,14 @@ function FilterLink({ href, label, count, active }: { href: string; label: strin
 
 export function RailMeta({ rows }: { rows: Array<{ label: string; value: React.ReactNode }> }) {
   return (
-    <div className="flex flex-col gap-[18px] font-mono text-[11px] text-dim">
-      <Link href="/" className="text-iris tracking-[0.12em] w-fit">
+    <div className="flex flex-col gap-s4 font-mono text-mono-sm text-dim">
+      <Link href="/" className="text-iris w-fit">
         ← index
       </Link>
       {rows.map(({ label, value }) => (
-        <div key={label} className="flex flex-col gap-1">
-          <span className="text-label tracking-[0.18em] uppercase">{label}</span>
-          <span className="leading-[1.7]">{value}</span>
+        <div key={label} className="flex flex-col gap-s1">
+          <span className="text-dim tracking-label uppercase">{label}</span>
+          <span className="leading-body-tight">{value}</span>
         </div>
       ))}
     </div>

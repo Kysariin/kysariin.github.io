@@ -83,8 +83,8 @@ export const PROJECTS = {
       imageUrl: rotomHeroImage,
       content: (
         <>
-          <p className="font-mono text-[11px] text-primary/70 tracking-tight lowercase mb-8">
-            // for the technical details: <a href="https://github.com/Kysariin/pokemonbattle" target="_blank" className="hover:underline text-primary">github.com/Kysariin/pokemonbattle</a>
+          <p className="text-body-xs leading-body-tight text-muted mb-s7">
+            for the technical details: <a href="https://github.com/Kysariin/pokemonbattle" target="_blank" className="hover:underline text-primary">github.com/Kysariin/pokemonbattle</a>
           </p>
           <h2>Concept</h2>
           <p>
@@ -104,15 +104,15 @@ export const PROJECTS = {
           </p>
 
           <h2>Hardware</h2>
-          <table className="min-w-full text-sm font-mono border-t border-border/40 mt-4 mb-8">
+          <table className="min-w-full text-mono-md font-mono border-t border-rule mt-s3 mb-s7">
             <thead>
-              <tr className="text-primary/70 border-b border-border/40 text-left">
+              <tr className="text-dim border-b border-rule text-left">
                 <th className="py-2">Component</th>
                 <th className="py-2">Quantity</th>
                 <th className="py-2">Role</th>
               </tr>
             </thead>
-            <tbody className="text-foreground/80">
+            <tbody className="text-body">
               <tr><td className="py-2">LilyGO TTGO T-Display (ESP32)</td><td>2</td><td>One per player -- handles input, display, and wireless</td></tr>
             </tbody>
           </table>
@@ -139,11 +139,11 @@ export const PROJECTS = {
           <ProjectMedia
             src={rotomHeroImage}
             alt="Squirtle vs. Charmander battle on two TTGO displays"
-            caption="Squirtle vs. Charmander — both boards side by side during a live battle."
+            caption="Squirtle vs. Charmander, both boards side by side during a live battle."
             variant="below"
             aspect="video"
           />
-          <div className="relative w-full aspect-video my-8 border border-border/40 rounded-md overflow-hidden bg-card/30">
+          <div className="relative w-full aspect-video my-s7 border border-rule-soft bg-panel overflow-hidden">
             <iframe
               src="https://www.youtube.com/embed/yGg6aisS4MQ"
               frameBorder="0"
@@ -183,11 +183,11 @@ export const PROJECTS = {
       imageUrl: mtaDuringDemoStill,
       content: (
         <>
-          <p className="font-mono text-[11px] text-primary/70 tracking-tight lowercase mb-8">
-            // group project members: Lucia Chen, Siying Ding, Tramy Dong, Zoe Homan, Abby Neate, Linda Tang, and Kate Harris (me)
+          <p className="text-body-xs leading-body-tight text-muted mb-s7">
+            group project members: Lucia Chen, Siying Ding, Tramy Dong, Zoe Homan, Abby Neate, Linda Tang, and Kate Harris (me)
           </p>
-          <p className="font-mono text-[11px] text-primary/70 tracking-tight lowercase mb-8">
-            // no github repo available as it is private and contains sensitive information for ESP-NOW that shouldn't be publicly accessible
+          <p className="text-body-xs leading-body-tight text-muted mb-s7">
+            no github repo available as it is private and contains sensitive information for ESP-NOW that shouldn't be publicly accessible
           </p>
 
           <h2>Concept</h2>
@@ -211,34 +211,34 @@ export const PROJECTS = {
             <li>Copper tape (sensors)</li>
             <li>Wires</li>
           </ul>
-          <table className="min-w-full text-sm font-mono border-t border-border/40 mt-4 mb-8">
+          <table className="min-w-full text-mono-md font-mono border-t border-rule mt-s3 mb-s7">
             <thead>
-              <tr className="text-primary/70 border-b border-border/40 text-left">
+              <tr className="text-dim border-b border-rule text-left">
                 <th className="py-2">Microcontroller</th>
                 <th className="py-2">Role</th>
               </tr>
             </thead>
-            <tbody className="text-foreground/80">
-              <tr className="border-b border-border/10"><td className="py-2">Ball collector</td><td>Reads sensors, detects imbalance, broadcasts motor commands</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Motor 0</td><td>Drives left deflector arm (chutes 0–1 vs. 2)</td></tr>
+            <tbody className="text-body">
+              <tr className="border-b border-rule-soft"><td className="py-2">Ball collector</td><td>Reads sensors, detects imbalance, broadcasts motor commands</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Motor 0</td><td>Drives left deflector arm (chutes 0–1 vs. 2)</td></tr>
               <tr><td className="py-2">Motor 1</td><td>Drives right deflector arm (chutes 2 vs. 3–4)</td></tr>
             </tbody>
           </table>
 
           <h3>Sensor wiring (ball collector)</h3>
-          <table className="min-w-full text-sm font-mono border-t border-border/40 mt-4 mb-8">
+          <table className="min-w-full text-mono-md font-mono border-t border-rule mt-s3 mb-s7">
             <thead>
-              <tr className="text-primary/70 border-b border-border/40 text-left">
+              <tr className="text-dim border-b border-rule text-left">
                 <th className="py-2">Chute</th>
                 <th className="py-2">Points</th>
                 <th className="py-2">GPIO</th>
               </tr>
             </thead>
-            <tbody className="text-foreground/80">
-              <tr className="border-b border-border/10"><td className="py-2">0 (leftmost)</td><td>50</td><td>13</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">1</td><td>100</td><td>17</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">2 (center)</td><td>200</td><td>25</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">3</td><td>100</td><td>26</td></tr>
+            <tbody className="text-body">
+              <tr className="border-b border-rule-soft"><td className="py-2">0 (leftmost)</td><td>50</td><td>13</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">1</td><td>100</td><td>17</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">2 (center)</td><td>200</td><td>25</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">3</td><td>100</td><td>26</td></tr>
               <tr><td className="py-2">4 (rightmost)</td><td>50</td><td>27</td></tr>
             </tbody>
           </table>
@@ -247,38 +247,38 @@ export const PROJECTS = {
           </p>
 
           <h3>Motor wiring</h3>
-          <table className="min-w-full text-sm font-mono border-t border-border/40 mt-4 mb-8">
+          <table className="min-w-full text-mono-md font-mono border-t border-rule mt-s3 mb-s7">
             <thead>
-              <tr className="text-primary/70 border-b border-border/40 text-left">
+              <tr className="text-dim border-b border-rule text-left">
                 <th className="py-2">Signal</th>
                 <th className="py-2">GPIO</th>
               </tr>
             </thead>
-            <tbody className="text-foreground/80">
-              <tr className="border-b border-border/10"><td className="py-2">IN1</td><td>2</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">IN2</td><td>15</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">IN3</td><td>13</td></tr>
+            <tbody className="text-body">
+              <tr className="border-b border-rule-soft"><td className="py-2">IN1</td><td>2</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">IN2</td><td>15</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">IN3</td><td>13</td></tr>
               <tr><td className="py-2">IN4</td><td>12</td></tr>
             </tbody>
           </table>
 
           <h2>System Design</h2>
           <p>
-            Each board's role is baked in at compile time via PlatformIO environments -- <code>ball_collector</code>, <code>motor_0</code>, <code>motor_1</code> — so the same <code>motor_controller.cpp</code> file flashes correctly to either motor board just by switching the environment, with <code>MY_CHANNEL</code> injected as a build flag.
+            Each board's role is baked in at compile time via PlatformIO environments (<code>ball_collector</code>, <code>motor_0</code>, <code>motor_1</code>), so the same <code>motor_controller.cpp</code> file flashes correctly to either motor board just by switching the environment, with <code>MY_CHANNEL</code> injected as a build flag.
           </p>
           <p>
             The ESP-NOW protocol is designed so each motor only acts on commands meant for it. We added a <code>GAME_ID</code> string (<code>"MTA_PACHINKO_42"</code>) as a first-field check so other groups' ESP-NOW traffic in the same room wouldn't interfere.
           </p>
           <p>
-            The motor angle computation lives entirely on the ball collector side. It computes <code>target_angle[0]</code> and <code>target_angle[1]</code> before broadcasting, so the motor boards just execute whatever angle they receive. A score-based multiplier ramps the response from 1× at the start of the game to 3.5× at high scores, and a jitter term grows proportionally — so early on the arms make small, rational corrections, and later they become genuinely unpredictable.
+            The motor angle computation lives entirely on the ball collector side. It computes <code>target_angle[0]</code> and <code>target_angle[1]</code> before broadcasting, so the motor boards just execute whatever angle they receive. A score-based multiplier ramps the response from 1× at the start of the game to 3.5× at high scores, and a jitter term grows proportionally, so early on the arms make small, rational corrections, and later they become genuinely unpredictable.
           </p>
           <p>
-            We also wrote a Python simulation (<code>sim/simulate.py</code>) that runs the full algorithm without any hardware — ball generation, imbalance detection, angle computation, score scaling — which was helpful to determine if the issue in our project was the code or the hardware.
+            We also wrote a Python simulation (<code>sim/simulate.py</code>) that runs the full algorithm without any hardware (ball generation, imbalance detection, angle computation, score scaling), which was helpful to determine if the issue in our project was the code or the hardware.
           </p>
           <ProjectMedia
             src={mtaPythonSim}
             alt="Python simulation of the pachinko algorithm"
-            caption="The Python sim running the full algorithm — ball generation, imbalance detection, and motor angle computation without any hardware."
+            caption="The Python sim running the full algorithm (ball generation, imbalance detection, and motor angle computation) without any hardware."
             variant="below"
             aspect="video"
           />
@@ -291,7 +291,7 @@ export const PROJECTS = {
             variant="below"
             aspect="video"
           />
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 my-8 items-start">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-s5 my-s7 items-start">
              <ProjectMedia
               src={mtaBoardCut}
               alt="Board cut with 3D printed chute collector"
@@ -310,7 +310,7 @@ export const PROJECTS = {
             />
 
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 my-8 items-start">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-s5 my-s7 items-start">
             <ProjectMedia
               src={mtaDryingRack}
               alt="Board drying on rack after painting"
@@ -328,7 +328,7 @@ export const PROJECTS = {
               className="my-0"
             />
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 my-8 items-start">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-s5 my-s7 items-start">
             <ProjectMedia
               src={mtaChuteWiring}
               alt="Chute collector wiring"
@@ -354,7 +354,7 @@ export const PROJECTS = {
               className="my-0"
             />
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 my-8 items-start">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-s5 my-s7 items-start">
             <ProjectMedia
               src={mtaBackOfBoard}
               alt="Back of the finished board"
@@ -403,8 +403,8 @@ export const PROJECTS = {
       imageUrl: sprawlHero,
       content: (
         <>
-          <p className="font-mono text-[11px] text-primary/70 tracking-tight lowercase mb-8">
-            // for the technical details and to run it yourself: <a href="https://github.com/Kysariin/neuromancer" target="_blank" className="hover:underline text-primary">github.com/Kysariin/neuromancer</a>
+          <p className="text-body-xs leading-body-tight text-muted mb-s7">
+            for the technical details and to run it yourself: <a href="https://github.com/Kysariin/neuromancer" target="_blank" className="hover:underline text-primary">github.com/Kysariin/neuromancer</a>
           </p>
           <h2>Concept</h2>
           <p>
@@ -417,7 +417,7 @@ export const PROJECTS = {
             There are two modes. Mode 0 is the Matrix. Audibly, it's a bed of sustained drone oscillators tuned to A minor pentatonic. Visually, I wanted to stick to Gibson's actual description of cyberspace as a colorless, infinite void, so it's entirely silver data rain, scan beams, and spinning wireframes over a stark grid. Mode 1 is the ICE. Hitting a pad triggers a distorted percussion hit alongside neon geometry, flying shards, and an oscilloscope. Holding the pad past 350ms crossfades the impact into a sustained bandpass tone.          </p>
 
           <h2>Demo</h2>
-          <div className="relative w-full aspect-video my-8 border border-border/40 rounded-md overflow-hidden bg-card/30">
+          <div className="relative w-full aspect-video my-s7 border border-rule-soft bg-panel overflow-hidden">
             <iframe
               src="https://www.youtube.com/embed/jqT7wY5lMDU"
               frameBorder="0"
@@ -426,7 +426,7 @@ export const PROJECTS = {
               title="sprawl. extended play"
             ></iframe>
           </div>
-          <div className="relative w-full aspect-video my-8 border border-border/40 rounded-md overflow-hidden bg-card/30">
+          <div className="relative w-full aspect-video my-s7 border border-rule-soft bg-panel overflow-hidden">
             <iframe
               src="https://www.youtube.com/embed/PQixQ9UT3OI"
               frameBorder="0"
@@ -445,35 +445,35 @@ export const PROJECTS = {
             <li>Vessel for housing the ESP32 and pads</li>
           </ul>
 
-          <table className="min-w-full text-sm font-mono border-t border-border/40 mt-4 mb-8">
+          <table className="min-w-full text-mono-md font-mono border-t border-rule mt-s3 mb-s7">
             <thead>
-              <tr className="text-primary/70 border-b border-border/40 text-left">
+              <tr className="text-dim border-b border-rule text-left">
                 <th className="py-2">Pad</th>
                 <th className="py-2">Function</th>
                 <th className="py-2">Touch Channel</th>
                 <th className="py-2">GPIO</th>
               </tr>
             </thead>
-            <tbody className="text-foreground/80">
-              <tr className="border-b border-border/10"><td className="py-2">0</td><td>Instrument</td><td>T8</td><td>33</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">1</td><td>Instrument</td><td>T5</td><td>12</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">2</td><td>Instrument</td><td>T4</td><td>13</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">3</td><td>Instrument</td><td>T7</td><td>27</td></tr>
+            <tbody className="text-body">
+              <tr className="border-b border-rule-soft"><td className="py-2">0</td><td>Instrument</td><td>T8</td><td>33</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">1</td><td>Instrument</td><td>T5</td><td>12</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">2</td><td>Instrument</td><td>T4</td><td>13</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">3</td><td>Instrument</td><td>T7</td><td>27</td></tr>
               <tr><td className="py-2">4</td><td>Mode Switch</td><td>T2</td><td>2</td></tr>
             </tbody>
           </table>
 
           <h3>Modes</h3>
-          <table className="min-w-full text-sm font-mono border-t border-border/40 mt-4 mb-8">
+          <table className="min-w-full text-mono-md font-mono border-t border-rule mt-s3 mb-s7">
             <thead>
-              <tr className="text-primary/70 border-b border-border/40 text-left">
+              <tr className="text-dim border-b border-rule text-left">
                 <th className="py-2">Mode</th>
                 <th className="py-2">Audio</th>
                 <th className="py-2">Visuals</th>
               </tr>
             </thead>
-            <tbody className="text-foreground/80">
-              <tr className="border-b border-border/10">
+            <tbody className="text-body">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">0 — DRONE</td>
                 <td>Sustained oscillators tuned to A minor pentatonic. Multiple pads build a chord. The filter opens the longer you hold.</td>
                 <td>Silver data rain, spinning polygons, scan beams, a grid.</td>
@@ -494,7 +494,7 @@ export const PROJECTS = {
             variant="below"
             aspect="video"
           />
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 my-8 items-start">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-s5 my-s7 items-start">
             <ProjectMedia
               src={sprawlCarve}
               alt="Carving the vessel"
@@ -512,7 +512,7 @@ export const PROJECTS = {
               className="my-0"
             />
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 my-8 items-start">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-s5 my-s7 items-start">
             <ProjectMedia
               src={sprawlSolder}
               alt="Soldering connections"
@@ -545,8 +545,8 @@ export const PROJECTS = {
       imageUrl: disorderGIF,
       content: (
         <>
-        <p className="font-mono text-[11px] text-primary/70 tracking-tight lowercase mb-8">
-          // click here for the github: <a href="https://github.com/Kysariin/-dis-order" target="_blank" className="hover:underline text-primary">github.com/Kysariin/-dis-order</a>
+        <p className="text-body-xs leading-body-tight text-muted mb-s7">
+          click here for the github: <a href="https://github.com/Kysariin/-dis-order" target="_blank" className="hover:underline text-primary">github.com/Kysariin/-dis-order</a>
         </p>
         <h2>Concept</h2>
         <p>
@@ -561,7 +561,7 @@ export const PROJECTS = {
         </p>
         <h2>Installation</h2>
         
-        <div className="relative w-full aspect-video my-8 border border-border/40 rounded-md overflow-hidden bg-card/30">
+        <div className="relative w-full aspect-video my-s7 border border-rule-soft bg-panel overflow-hidden">
           <iframe
             src="https://player.vimeo.com/video/1169408407?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479"
             frameBorder="0"
@@ -620,8 +620,8 @@ export const PROJECTS = {
       imageUrl: heartVideo,
       content: (
         <>
-          <p className="font-mono text-[11px] text-primary/70 tracking-tight lowercase mb-8">
-            // click here for the PCB files: <a href="https://github.com/Kysariin/COMS3930_PCB" target="_blank" className="hover:underline text-primary">github.com/Kysariin/COMS3930_PCB</a>
+          <p className="text-body-xs leading-body-tight text-muted mb-s7">
+            click here for the PCB files: <a href="https://github.com/Kysariin/COMS3930_PCB" target="_blank" className="hover:underline text-primary">github.com/Kysariin/COMS3930_PCB</a>
           </p>
           <h2>Concept</h2>
           <p>
@@ -661,41 +661,41 @@ export const PROJECTS = {
           </p>
 
           <h3>Bill of Materials</h3>
-          <table className="min-w-full text-sm font-mono border-t border-border/40 mt-4">
+          <table className="min-w-full text-mono-md font-mono border-t border-rule mt-s3">
             <thead>
-              <tr className="text-primary/70 border-b border-border/40 text-left">
+              <tr className="text-dim border-b border-rule text-left">
                 <th className="py-2">Component</th>
                 <th className="py-2">Label</th>
                 <th className="py-2">Value</th>
               </tr>
             </thead>
-            <tbody className="text-foreground/80">
-              <tr className="border-b border-border/10">
+            <tbody className="text-body">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">Timer Chip</td>
                 <td>U1</td>
                 <td>TLC555xP</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">Resistor 1</td>
                 <td>R1</td>
                 <td>4.7 kΩ</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">Resistor 2</td>
                 <td>R2</td>
                 <td>33 kΩ</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">Resistor 3</td>
                 <td>R3</td>
                 <td>470 Ω</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">Capacitor 1</td>
                 <td>C1</td>
                 <td>10 µF</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">Capacitor 2</td>
                 <td>C2</td>
                 <td>10 nF</td>
@@ -709,7 +709,7 @@ export const PROJECTS = {
           </table>
 
           <h3>Details</h3>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-s3 my-s7">
             <ProjectMedia 
               src={heartSchematic} 
               alt="heArt Schematic" 
@@ -723,7 +723,7 @@ export const PROJECTS = {
               className="my-0"
             />
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 my-12 items-start">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-s5 my-s8 items-start">
             <ProjectMedia 
               src={heartPostMill}
               alt="heArt after the milling process"
@@ -757,7 +757,7 @@ export const PROJECTS = {
             aspect="video"
             className="my-0"
           />
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 my-12 items-start">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-s5 my-s8 items-start">
             <ProjectMedia
               src={heartCloseup}
               alt="Closeup of the center of heArt"
@@ -882,8 +882,8 @@ export const PROJECTS = {
       imageUrl: utagoeHeroImage,
       content: (
         <>
-          <p className="font-mono text-[11px] text-primary/70 tracking-tight lowercase mb-8">
-            {"// source: "}
+          <p className="text-body-xs leading-body-tight text-muted mb-s7">
+            {"source: "}
             <a
               href="https://github.com/Kysariin/utagoe_synthesizer"
               target="_blank"
@@ -929,51 +929,51 @@ export const PROJECTS = {
             filter system (vocal tract). Different vowel sounds come from
             different resonant peaks called formants.
           </p>
-          <table className="min-w-full text-sm font-mono border-t border-border/40 mt-4 mb-8">
+          <table className="min-w-full text-mono-md font-mono border-t border-rule mt-s3 mb-s7">
             <thead>
-              <tr className="text-primary/70 border-b border-border/40 text-left">
+              <tr className="text-dim border-b border-rule text-left">
                 <th className="py-2">Component</th>
                 <th className="py-2">WebAudio Node</th>
                 <th className="py-2">Role</th>
               </tr>
             </thead>
-            <tbody className="text-foreground/80">
-              <tr className="border-b border-border/10">
+            <tbody className="text-body">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">Glottal source</td>
                 <td>
                   Custom <code>PeriodicWave</code> oscillator
                 </td>
                 <td>Approximates vocal cord vibration</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">Pre-emphasis</td>
                 <td>
                   <code>BiquadFilter</code> (highshelf +8dB @ 1kHz)
                 </td>
                 <td>Compensates for source rolloff</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">Formant bank</td>
                 <td>
                   4× <code>BiquadFilter</code> (bandpass) in parallel
                 </td>
                 <td>Shapes source into vowel sounds</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">Formant gains</td>
                 <td>
                   4× <code>GainNode</code>
                 </td>
                 <td>Per-formant amplitude weighting</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">Dry mix</td>
                 <td>
                   <code>GainNode</code>
                 </td>
                 <td>Preserves voice body between formant peaks</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">Noise source</td>
                 <td>
                   <code>BufferSource</code> (white noise) →{" "}
@@ -981,7 +981,7 @@ export const PROJECTS = {
                 </td>
                 <td>Fricatives and plosive bursts</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">Breath noise</td>
                 <td>
                   <code>BufferSource</code> → highpass{" "}
@@ -989,7 +989,7 @@ export const PROJECTS = {
                 </td>
                 <td>Continuous aspiration</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">Reverb</td>
                 <td>
                   <code>ConvolverNode</code>
@@ -1015,7 +1015,7 @@ export const PROJECTS = {
           </p>
           <p>
             The glottal source uses <code>createPeriodicWave</code> with
-            harmonics falling at 1/n^1.2 — slightly flatter rolloff than a
+            harmonics falling at 1/n^1.2, a slightly flatter rolloff than a
             sawtooth (1/n) and closer to a real glottal pulse. Two detuned
             copies run in parallel at 1.000× and 1.004× the target pitch.
           </p>
@@ -1032,9 +1032,9 @@ export const PROJECTS = {
             are frequency-dependent -- lower formants are broader, higher
             formants narrower.
           </p>
-          <table className="min-w-full text-sm font-mono border-t border-border/40 mt-4 mb-8">
+          <table className="min-w-full text-mono-md font-mono border-t border-rule mt-s3 mb-s7">
             <thead>
-              <tr className="text-primary/70 border-b border-border/40 text-left">
+              <tr className="text-dim border-b border-rule text-left">
                 <th className="py-2">Vowel</th>
                 <th className="py-2">F1</th>
                 <th className="py-2">F2</th>
@@ -1042,29 +1042,29 @@ export const PROJECTS = {
                 <th className="py-2">F4</th>
               </tr>
             </thead>
-            <tbody className="text-foreground/80">
-              <tr className="border-b border-border/10">
+            <tbody className="text-body">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">/a/</td>
                 <td>950 Hz</td>
                 <td>1400 Hz</td>
                 <td>2800 Hz</td>
                 <td>3400 Hz</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">/i/</td>
                 <td>300 Hz</td>
                 <td>2800 Hz</td>
                 <td>3400 Hz</td>
                 <td>4000 Hz</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">/u/</td>
                 <td>380 Hz</td>
                 <td>950 Hz</td>
                 <td>2800 Hz</td>
                 <td>3400 Hz</td>
               </tr>
-              <tr className="border-b border-border/10">
+              <tr className="border-b border-rule-soft">
                 <td className="py-2">/e/</td>
                 <td>700 Hz</td>
                 <td>2600 Hz</td>
@@ -1148,11 +1148,11 @@ export const PROJECTS = {
           <ProjectMedia
             src={utagoeUiImage}
             alt="utagoe synthesizer UI"
-            caption="The utagoe interface — romaji input grid, note assignment, and real-time FFT spectrum visualizer."
+            caption="The utagoe interface: romaji input grid, note assignment, and real-time FFT spectrum visualizer."
             variant="below"
             aspect="video"
           />
-          <div className="relative w-full aspect-video my-8 border border-border/40 rounded-md overflow-hidden bg-card/30">
+          <div className="relative w-full aspect-video my-s7 border border-rule-soft bg-panel overflow-hidden">
             <iframe
               src="https://www.youtube.com/embed/GSddzD1q-Cs"
               frameBorder="0"
@@ -1241,8 +1241,8 @@ export const PROJECTS = {
       imageUrl: seanceScreenImage,
       content: (
         <>
-          <p className="font-mono text-[11px] text-primary/70 tracking-tight lowercase mb-8">
-            // for the technical details and to run it yourself: <a href="https://github.com/Kysariin/seance" target="_blank" className="hover:underline text-primary">github.com/Kysariin/seance</a>
+          <p className="text-body-xs leading-body-tight text-muted mb-s7">
+            for the technical details and to run it yourself: <a href="https://github.com/Kysariin/seance" target="_blank" className="hover:underline text-primary">github.com/Kysariin/seance</a>
           </p>
 
           <h3>
@@ -1274,17 +1274,17 @@ export const PROJECTS = {
           <p>
             The most interesting thing I learned implementing this was that there's a tension between order and creativity in Markov chains.
           </p>
-          <table className="min-w-full text-sm font-mono border-t border-border/40 mt-4 mb-8">
+          <table className="min-w-full text-mono-md font-mono border-t border-rule mt-s3 mb-s7">
             <thead>
-              <tr className="text-primary/70 border-b border-border/40 text-left">
+              <tr className="text-dim border-b border-rule text-left">
                 <th className="py-2">Order</th>
                 <th className="py-2">State</th>
                 <th className="py-2">Result</th>
               </tr>
             </thead>
-            <tbody className="text-foreground/80">
-              <tr className="border-b border-border/10"><td className="py-2">1st</td><td>1 previous note</td><td>Random and surprising -- melodically incoherent, could go anywhere</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">2nd</td><td>2 previous notes</td><td>The sweet spot in my opinion -- feels genuinely new but has the same vibe</td></tr>
+            <tbody className="text-body">
+              <tr className="border-b border-rule-soft"><td className="py-2">1st</td><td>1 previous note</td><td>Random and surprising -- melodically incoherent, could go anywhere</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">2nd</td><td>2 previous notes</td><td>The sweet spot in my opinion -- feels genuinely new but has the same vibe</td></tr>
               <tr><td className="py-2">3rd</td><td>3 previous notes</td><td>Starts replaying fragments of the originals -- more accurate, BUT less original</td></tr>
             </tbody>
           </table>
@@ -1305,33 +1305,33 @@ export const PROJECTS = {
           </ul>
 
           <h2>Training Corpus</h2>
-          <table className="min-w-full text-sm font-mono border-t border-border/40 mt-4 mb-8">
+          <table className="min-w-full text-mono-md font-mono border-t border-rule mt-s3 mb-s7">
             <thead>
-              <tr className="text-primary/70 border-b border-border/40 text-left">
+              <tr className="text-dim border-b border-rule text-left">
                 <th className="py-2">Song</th>
                 <th className="py-2">Artist</th>
               </tr>
             </thead>
-            <tbody className="text-foreground/80">
-              <tr className="border-b border-border/10"><td className="py-2">A Forest</td><td>The Cure</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Atmosphere</td><td>Joy Division</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Bela Lugosi's Dead</td><td>Bauhaus</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Black Celebration</td><td>Depeche Mode</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Black No. 1</td><td>Type O Negative</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Black Planet</td><td>Sisters of Mercy</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Christian Woman</td><td>Type O Negative</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Dark Entries</td><td>Bauhaus</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Disintegration</td><td>The Cure</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Hanging Garden</td><td>The Cure</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">In Your Room</td><td>Depeche Mode</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">It's a Sin</td><td>Pet Shop Boys</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Join Me in Death</td><td>HIM</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Killing Moon</td><td>Echo & the Bunnymen</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Love Like Blood</td><td>Killing Joke</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Not In Love (feat. Robert Smith)</td><td>Crystal Castles</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Sacrifice</td><td>Depeche Mode</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">She Sells Sanctuary</td><td>The Cult</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Spellbound</td><td>Siouxsie and the Banshees</td></tr>
+            <tbody className="text-body">
+              <tr className="border-b border-rule-soft"><td className="py-2">A Forest</td><td>The Cure</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Atmosphere</td><td>Joy Division</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Bela Lugosi's Dead</td><td>Bauhaus</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Black Celebration</td><td>Depeche Mode</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Black No. 1</td><td>Type O Negative</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Black Planet</td><td>Sisters of Mercy</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Christian Woman</td><td>Type O Negative</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Dark Entries</td><td>Bauhaus</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Disintegration</td><td>The Cure</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Hanging Garden</td><td>The Cure</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">In Your Room</td><td>Depeche Mode</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">It's a Sin</td><td>Pet Shop Boys</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Join Me in Death</td><td>HIM</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Killing Moon</td><td>Echo & the Bunnymen</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Love Like Blood</td><td>Killing Joke</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Not In Love (feat. Robert Smith)</td><td>Crystal Castles</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Sacrifice</td><td>Depeche Mode</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">She Sells Sanctuary</td><td>The Cult</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Spellbound</td><td>Siouxsie and the Banshees</td></tr>
               <tr><td className="py-2">Stripped</td><td>Depeche Mode</td></tr>
             </tbody>
           </table>
@@ -1347,8 +1347,8 @@ export const PROJECTS = {
       imageUrl: babelHero,
       content: (
         <>
-          <p className="font-mono text-[11px] text-primary/70 tracking-tight lowercase mb-8">
-            // click here for the github: <a href="https://github.com/Kysariin/lab3_compsound" target="_blank" className="hover:underline text-primary">github.com/Kysariin/lab3_compsound</a>
+          <p className="text-body-xs leading-body-tight text-muted mb-s7">
+            click here for the github: <a href="https://github.com/Kysariin/lab3_compsound" target="_blank" className="hover:underline text-primary">github.com/Kysariin/lab3_compsound</a>
           </p>
 
           <h3>
@@ -1412,18 +1412,18 @@ export const PROJECTS = {
           </ul>
           <h3>The Randomizer</h3>
           <p>Every metronome tick, four parameters get independently updated:</p>
-          <table className="min-w-full text-sm font-mono border-t border-border/40 mt-4 mb-8">
+          <table className="min-w-full text-mono-md font-mono border-t border-rule mt-s3 mb-s7">
             <thead>
-              <tr className="text-primary/70 border-b border-border/40 text-left">
+              <tr className="text-dim border-b border-rule text-left">
                 <th className="py-2">Parameter</th>
                 <th className="py-2">Range</th>
                 <th className="py-2">What it controls</th>
               </tr>
             </thead>
-            <tbody className="text-foreground/80">
-              <tr className="border-b border-border/10"><td className="py-2">Carrier frequency</td><td>200–2500 Hz</td><td>The pitch of each chirp</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Modulator frequency</td><td>carrier × random(0–0.5)</td><td>The kind of overtones, tied to the carrier so it sounds coherent</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2">Modulation index</td><td>20–840</td><td>How intense/harsh each chirp is</td></tr>
+            <tbody className="text-body">
+              <tr className="border-b border-rule-soft"><td className="py-2">Carrier frequency</td><td>200–2500 Hz</td><td>The pitch of each chirp</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Modulator frequency</td><td>carrier × random(0–0.5)</td><td>The kind of overtones, tied to the carrier so it sounds coherent</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2">Modulation index</td><td>20–840</td><td>How intense/harsh each chirp is</td></tr>
               <tr><td className="py-2">Output amplitude</td><td>0–0.3</td><td>How loud each tick is</td></tr>
             </tbody>
           </table>
@@ -1440,26 +1440,26 @@ export const PROJECTS = {
           </ul>
 
           <h2>Two Approaches to Synthesis</h2>
-          <table className="min-w-full text-sm font-mono border-t border-border/40 mt-4 mb-8">
+          <table className="min-w-full text-mono-md font-mono border-t border-rule mt-s3 mb-s7">
             <thead>
-              <tr className="text-primary/70 border-b border-border/40 text-left">
+              <tr className="text-dim border-b border-rule text-left">
                 <th className="py-2"></th>
                 <th className="py-2">Part I (brook)</th>
                 <th className="py-2">Part II (R2D2)</th>
               </tr>
             </thead>
-            <tbody className="text-foreground/80">
-              <tr className="border-b border-border/10"><td className="py-2 text-primary/70">Approach</td><td>Subtractive -- start with everything, filter away</td><td>FM -- start with pure tones, build up complexity</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2 text-primary/70">Source</td><td>Brown noise (all frequencies at once)</td><td>Two sine waves (simplest possible sound)</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2 text-primary/70">Interesting sounds from</td><td>Removing frequencies</td><td>Creating new frequencies via modulation</td></tr>
-              <tr className="border-b border-border/10"><td className="py-2 text-primary/70">Expressiveness from</td><td>Wobbling the filter cutoff</td><td>Randomizing all the synth parameters</td></tr>
-              <tr><td className="py-2 text-primary/70">Shared trick</td><td colSpan={2}><code>.connect(param)</code> -- routing audio into a setting</td></tr>
+            <tbody className="text-body">
+              <tr className="border-b border-rule-soft"><td className="py-2 text-dim">Approach</td><td>Subtractive -- start with everything, filter away</td><td>FM -- start with pure tones, build up complexity</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2 text-dim">Source</td><td>Brown noise (all frequencies at once)</td><td>Two sine waves (simplest possible sound)</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2 text-dim">Interesting sounds from</td><td>Removing frequencies</td><td>Creating new frequencies via modulation</td></tr>
+              <tr className="border-b border-rule-soft"><td className="py-2 text-dim">Expressiveness from</td><td>Wobbling the filter cutoff</td><td>Randomizing all the synth parameters</td></tr>
+              <tr><td className="py-2 text-dim">Shared trick</td><td colSpan={2}><code>.connect(param)</code> -- routing audio into a setting</td></tr>
             </tbody>
           </table>
           <p>Both use modulation, but from opposite directions. Subtractive starts with everything and sculpts down. FM starts with almost nothing and builds up.</p>
 
           <h2>Process</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 my-8 items-start">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-s5 my-s7 items-start">
             <ProjectMedia
               src={babelFigure}
               alt="Farnell's R2D2 Pure Data patch with color-coded branches"
@@ -1498,8 +1498,8 @@ export const PROJECTS = {
       imageUrl: colorfulKeyboard2Image, // Don't forget to import this asset at the top
       content: (
         <>
-          <p className="font-mono text-[11px] text-primary/70 tracking-tight lowercase mb-8">
-            // source code: <a href="https://github.com/Kysariin/colorful-keyboard-with-synth" target="_blank" className="hover:underline text-primary">github.com/Kysariin/colorful-keyboard-with-synth</a>
+          <p className="text-body-xs leading-body-tight text-muted mb-s7">
+            source code: <a href="https://github.com/Kysariin/colorful-keyboard-with-synth" target="_blank" className="hover:underline text-primary">github.com/Kysariin/colorful-keyboard-with-synth</a>
           </p>
 
           <h3><a href="https://kysariin.github.io/colorful-keyboard-with-synth/" target="_blank">LAUNCH LIVE DEMO</a></h3>
@@ -1509,7 +1509,7 @@ export const PROJECTS = {
           </ul>
 
           <h4>Project Demo</h4>
-          <div className="relative w-full aspect-video my-8 border border-border/40 rounded-md overflow-hidden bg-card/30">
+          <div className="relative w-full aspect-video my-s7 border border-rule-soft bg-panel overflow-hidden">
             <iframe
               src="https://player.vimeo.com/video/1164856784?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479"
               frameBorder="0"

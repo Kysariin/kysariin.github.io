@@ -9,8 +9,8 @@ export default function EntryPage({ slug }: { slug: string }) {
   if (!entry) {
     return (
       <Shell>
-        <h1 className="text-[52px] leading-none">not found</h1>
-        <p className="mt-4 text-[16px] leading-[1.85] text-muted">
+        <h1 className="text-hero leading-display">not found</h1>
+        <p className="mt-s4 text-body-md leading-body text-muted">
           nothing at that address.{" "}
           <Link href="/" className="text-iris">
             back to the index
@@ -41,7 +41,7 @@ export default function EntryPage({ slug }: { slug: string }) {
     rows.push({
       label: "made with",
       value: (
-        <span className="flex flex-wrap gap-3">
+        <span className="flex flex-wrap gap-s3">
           {entry.tags.map((t) => (
             <span key={t}>{t}</span>
           ))}
@@ -69,24 +69,24 @@ export default function EntryPage({ slug }: { slug: string }) {
 
   return (
     <Shell meta={<RailMeta rows={rows} />}>
-      <div className="flex flex-col gap-[34px]">
-        <header className="flex flex-col gap-3.5">
+      <div className="flex flex-col gap-s7">
+        <header className="flex flex-col gap-s3">
           <span
             className={
-              "font-mono text-[11px] tracking-[0.2em] uppercase " + (isProject ? "text-iris" : "text-moss")
+              "font-mono text-mono-xs tracking-label uppercase " + (isProject ? "text-iris" : "text-moss")
             }
           >
             {isProject ? "project" : "writing"} · {shortDate(entry.date)}
           </span>
-          <h1 className="text-[72px] leading-[1.02]">{entry.title}</h1>
-          <p className="m-0 max-w-[616px] font-serif italic text-[23px] leading-[1.5] text-[#b8b4c8]">
+          <h1 className="text-page leading-display">{entry.title}</h1>
+          <p className="m-0 max-w-measure font-serif font-title italic text-note leading-italic text-body">
             {entry.summary}
           </p>
         </header>
 
         {entry.imageUrl && (
           <figure className="m-0">
-            <div className="bg-panel border border-rule-soft p-2.5">
+            <div className="bg-panel border border-rule-soft p-s2">
               {isVideo ? (
                 <video src={entry.imageUrl} autoPlay muted loop playsInline className="block w-full" />
               ) : (

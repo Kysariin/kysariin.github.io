@@ -30,11 +30,11 @@ export function ProjectMedia({
 
   return (
     <>
-      <figure className={cn("my-8 max-w-xl mx-auto", className)}>
+      <figure className={cn("my-s7 max-w-xl mx-auto", className)}>
         <div
           onClick={() => !isVideo && setIsZoomed(true)}
           className={cn(
-            "group relative overflow-hidden border border-rule-soft bg-panel p-2.5",
+            "group relative overflow-hidden border border-rule-soft bg-panel p-s2",
             aspectClass,
             !isVideo && "cursor-zoom-in",
           )}
@@ -50,23 +50,23 @@ export function ProjectMedia({
           )}
 
           {variant === "overlay" && caption && (
-            <figcaption className="pointer-events-none absolute inset-x-0 bottom-0 p-3 font-mono text-[11px] tracking-[0.06em] text-ink opacity-0 group-hover:opacity-100 transition-opacity duration-150 bg-bg/80">
+            <figcaption className="pointer-events-none absolute inset-x-0 bottom-0 p-s3 text-body-xs leading-body-tight text-ink border-t border-rule-soft bg-bg invisible group-hover:visible">
               {caption}
             </figcaption>
           )}
         </div>
         {variant === "below" && caption && (
-          <figcaption className="mt-[10px] font-mono text-[11px] tracking-[0.06em] text-dim">{caption}</figcaption>
+          <figcaption className="mt-s2 text-body-xs leading-body-tight text-muted">{caption}</figcaption>
         )}
       </figure>
 
       {isZoomed && (
         <div
-          className="fixed inset-0 z-[100] flex items-center justify-center bg-bg/95 p-4 md:p-10 cursor-zoom-out"
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-bg p-s3 md:p-s8 cursor-zoom-out"
           onClick={() => setIsZoomed(false)}
         >
           <img src={src} alt={alt} className="max-w-full max-h-full object-contain" />
-          <button className="absolute top-8 right-8 font-mono text-[10px] tracking-[0.2em] uppercase text-dim hover:text-iris transition-colors duration-150">
+          <button className="absolute top-s7 right-s7 font-mono text-mono-sm text-dim hover:text-iris transition-colors duration-150">
             close
           </button>
         </div>
